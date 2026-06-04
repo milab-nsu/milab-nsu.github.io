@@ -11,7 +11,7 @@
 - title: "Figures as Evidence: Multi-Image Scientific Generation"
   image: TBA.jpeg
   description: 
-  authors: Jawad Ibn Ahad*, Mritunjoy Chakraborty*, Fuad Rahman, Sifat Momen, Shafin Rahman, Nabeel Mohammed 
+  authors: Jawad Ibn Ahad\*, Mritunjoy Chakraborty\*, Fuad Rahman, Sifat Momen, Shafin Rahman, Nabeel Mohammed 
   link:
     url: 
     display: "ICDAR 2026"
@@ -39,11 +39,11 @@
   news2:
 
 - title: "STEALTH: Secure Transformer for Encrypted Alignment of Latent Text Embeddings via Semantic Isomorphism Enforcement (SIE) Loss Function"
-  image: stelth.JPG
+  image: stelth_acl.JPG
   description: 
   authors: Nafew Azim, Nabeel Mohammed
   link:
-    url: 
+    url: https://openreview.net/pdf?id=73PV17dVCM
     display: "Transactions on Machine Learning Research (TMLR)"
   highlight: 1
   news2:
@@ -52,7 +52,7 @@
   image: Adaptive_weight_PT.JPG
   description: 
   authors: Nafew Azim, Fuad Rahman, Nabeel Mohammed
-  link:
+  link: https://openreview.net/pdf?id=X7stSSmwYc
     url: 
     display: "ACL 2026 (Industry Track)"
   highlight: 1
@@ -63,7 +63,7 @@
   description: 
   authors: Rashik Iram Chowdhury, Shakirul Islam Leeon, Tarbia Hasan, Suhra Noor, Sifat Momen
   link:
-    url: 
+    url: https://www.sciencedirect.com/science/article/abs/pii/S1746809426010864
     display: "Biomedical Signal Processing and Control"
   highlight: 1
   news2:
@@ -71,9 +71,9 @@
 - title: "GE-ViP: Graph-enhanced vision pipeline for weakly supervised histopathology slide analysis"
   image: GEVIP.jpeg
   description: 
-  authors: Maisha Rahman*, Jawad Ibn Ahad*, Md. Mehedi Hassan, Golam Moursalin, Sifat Momen
+  authors: Maisha Rahman\*, Jawad Ibn Ahad\*, Md. Mehedi Hassan, Golam Moursalin, Sifat Momen
   link:
-    url: 
+    url: https://www.sciencedirect.com/science/article/abs/pii/S0925231226006272
     display: "Neurocomputing"
   highlight: 1
   news2:
@@ -82,7 +82,7 @@
   image: Labels_Generated.jpeg
   description: 
   authors: Md Rakibul Hasan, Yue Yao, Md Zakir Hossain, Aneesh Krishna, Imre Rudas, Shafin Rahman, and Tom Gedeon
-  link:
+  link: https://ieeexplore.ieee.org/abstract/document/11422901
     url: 
     display: "IEEE Journal of Selected Topics in Signal Processing"
   highlight: 1
@@ -93,7 +93,7 @@
   description: 
   authors: Md Fahim Shahoriar Titu, Mahir AfserPavel, Afifa Zain Apurba,  Saif Ahmed,  Shafin Rahman, James Dudley, Taseef Hasan Farook
   link:
-    url: 
+    url: https://onlinelibrary.wiley.com/doi/10.1155/ijod/4148741
     display: "International Journal of Dentistry"
   highlight: 1
   news2:
@@ -103,7 +103,7 @@
   description: 
   authors: Jawad Ibn Ahad, Maisha Rahman, Amrijit Biswas, Muhammad Rafsan Kabir, Robin Krambroeckers, Sifat Momen, Nabeel Mohammed, Shafin Rahman
   link:
-    url: 
+    url: https://openaccess.thecvf.com/content/WACV2026/papers/Ibn_Ahad_Beyond_Real_Weights_Hypercomplex_Representations_for_Stable_Quantization_WACV_2026_paper.pdf
     display: "WACV 2026"
   highlight: 1
   news2:
