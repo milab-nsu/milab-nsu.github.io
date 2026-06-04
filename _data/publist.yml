@@ -4,14 +4,14 @@
   authors: Amrijit Biswas, Mustafa Kamal, Robin Krambroeckers, M M Lutfe Elahi, Sifat Momen, Nabeel Mohammed, Shafin Rahman
   link:
     url: 
-    display: KDD 2026"
+    display: KDD 2026
   highlight: 1
   news2:
 
 - title: "Figures as Evidence: Multi-Image Scientific Generation"
   image: TBA.jpeg
   description: 
-  authors: Jawad Ibn Ahad, Mritunjoy Chakraborty, Fuad Rahman, Sifat Momen, Shafin Rahman, Nabeel Mohammed 
+  authors: Jawad Ibn Ahad*, Mritunjoy Chakraborty*, Fuad Rahman, Sifat Momen, Shafin Rahman, Nabeel Mohammed 
   link:
     url: 
     display: "ICDAR 2026"
@@ -39,12 +39,12 @@
   news2:
 
 - title: "STEALTH: Secure Transformer for Encrypted Alignment of Latent Text Embeddings via Semantic Isomorphism Enforcement (SIE) Loss Function"
-  image: STELTH.jpg
+  image: stelth.JPG
   description: 
   authors: Nafew Azim, Nabeel Mohammed
   link:
     url: 
-    display: "TMLR"
+    display: "Transactions on Machine Learning Research (TMLR)"
   highlight: 1
   news2:
 
@@ -69,9 +69,9 @@
   news2:
 
 - title: "GE-ViP: Graph-enhanced vision pipeline for weakly supervised histopathology slide analysis"
-  image: GE-ViP.jpeg
+  image: GEVIP.jpeg
   description: 
-  authors: Maisha Rahman, Jawad Ibn Ahad, Md. Mehedi Hassan, Golam Moursalin, Sifat Momen
+  authors: Maisha Rahman*, Jawad Ibn Ahad*, Md. Mehedi Hassan, Golam Moursalin, Sifat Momen
   link:
     url: 
     display: "Neurocomputing"
@@ -84,7 +84,7 @@
   authors: Md Rakibul Hasan, Yue Yao, Md Zakir Hossain, Aneesh Krishna, Imre Rudas, Shafin Rahman, and Tom Gedeon
   link:
     url: 
-    display: "IEEE JOURNAL OF SELECTED TOPICS IN SIGNAL PROCESSING"
+    display: "IEEE Journal of Selected Topics in Signal Processing"
   highlight: 1
   news2:
 
