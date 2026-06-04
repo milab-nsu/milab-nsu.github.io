@@ -52,8 +52,8 @@
   image: Adaptive_weight_PT.JPG
   description: 
   authors: Nafew Azim, Fuad Rahman, Nabeel Mohammed
-  link: https://openreview.net/pdf?id=X7stSSmwYc
-    url: 
+  link: 
+    url: https://openreview.net/pdf?id=X7stSSmwYc
     display: "ACL 2026 (Industry Track)"
   highlight: 1
   news2:
@@ -82,8 +82,8 @@
   image: Labels_Generated.jpeg
   description: 
   authors: Md Rakibul Hasan, Yue Yao, Md Zakir Hossain, Aneesh Krishna, Imre Rudas, Shafin Rahman, and Tom Gedeon
-  link: https://ieeexplore.ieee.org/abstract/document/11422901
-    url: 
+  link: 
+    url: https://ieeexplore.ieee.org/abstract/document/11422901
     display: "IEEE Journal of Selected Topics in Signal Processing"
   highlight: 1
   news2:
